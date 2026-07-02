@@ -8,7 +8,7 @@ Running angular via `ng serve` with an alternative localization, like it is comm
 This repository contains a reproduction of the error. Running `npm run start` will work fine.<br>
 Running `npm run start-de` instead, will start the same angular SPA with german translations. In this case the browser stays blank and an error turns up in the browser console.
 
-I have found this bug for the first time in ng-bootstrap 20.0.0.
+I have found this bug for the first time in ng-bootstrap 20.0.0. As this example shows, the bug is still present in ng-bootstrap 21.0.0.
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.5.
 
