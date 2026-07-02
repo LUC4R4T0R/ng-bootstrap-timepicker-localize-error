@@ -1,5 +1,15 @@
 # NgBootstrapTimepickerLocalizeError
 
+This repository is a proof of concept for a bug in ng-bootstrap's timepicker. 
+
+Running angular via `ng serve` with an alternative localization, like it is common for testing translations, will cause a runtime-error (in the browser) in ngb-timepicker:<br>
+`ERROR TypeError: $localize is not a function`
+
+This repository contains a reproduction of the error. Running `npm run start` will work fine.<br>
+Running `npm run start-de` instead, will start the same angular SPA with german translations. In this case the browser stays blank and an error turns up in the browser console.
+
+I have found this bug for the first time in ng-bootstrap 20.0.0.
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.5.
 
 ## Development server
